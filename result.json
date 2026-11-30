@@ -1,5 +1,12 @@
 {
-    "erreur": "401100 solde créditeur et débiteur en N-1 de la balance N-1\n481200 solde créditeur et débiteur en N-1 de la balance N-1\n481200 solde créditeur et débiteur en N-1 de la balance N\n",
-    "bloquage": [],
-    "longueur": 0
+    "erreur": "481200 solde créditeur et débiteur en N-1 \n481200 solde créditeur et débiteur en N-1 \n",
+    "bloquage": [
+        "120000 : Numéro de compte non conforme au SYSCOHADA  , modification obligatoire",
+        "481200 : Solde de clôture N-1 diffent Solde d'ouverture N",
+        "196100 : Solde d'ouverture different de 0 en N mais compte absent en N-1",
+        "447410 : Solde d'ouverture different de 0 en N mais compte absent en N-1",
+        "447800 : Solde d'ouverture different de 0 en N mais compte absent en N-1",
+        "448600 : Solde d'ouverture different de 0 en N mais compte absent en N-1"
+    ],
+    "longueur": 6
 }

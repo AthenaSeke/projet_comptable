@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Traitement en cours...</title>
+</head>
+<body>
+    <h1>Veuillez patienter...</h1>
+    <p>Le traitement est en cours. Cette page se mettra à jour automatiquement.</p>
+
+    <script>
+        function checkStatus() {
+            fetch("/status/{{ task_id }}")
+                .then(r => r.json())
+                .then(data => {
+                    if (data.status === "done") {
+                        window.location.href = "/resultat/{{ client_id }}";
+                    } else {
+                        setTimeout(checkStatus, 20);
+                    }
+                });
+        }
+        checkStatus();
+    </script>
+</body>
+</html>

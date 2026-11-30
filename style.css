@@ -1,0 +1,105 @@
+.athbutton{
+  color: goldenrod;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+}
+.athbutton:hover{
+  color:rgb(145, 18, 18) ;
+  box-shadow: 0 8px 10px -10px rgba(199, 45, 7, 0.507);
+  border-width: 10px;
+  border-color: rgb(187, 145, 8)
+}
+ .athtitle{
+  color: rgb(145, 18, 18);
+ }
+ 
+  .athtitle:hover{
+    color: goldenrod;
+    box-shadow: 0 8px 10px -10px rgba(199, 45, 7, 0.507);
+    border-width: 10px;
+    border-color: rgb(187, 145, 8);
+  } 
+  .athlink{
+    color: goldenrod;
+  }
+  .athlink:hover{
+    color: crimson;
+  }
+  .athmenu{
+    color:rgb(80, 4, 19);
+  }
+  .athmenu:hover{
+    color: goldenrod;
+  }
+.superposition{
+    position: relative;
+}
+.athback{
+    position: absolute;
+    top: 5px;
+    z-index: 1;
+    left: 0px;
+}
+.athfront{
+    position: absolute;
+    z-index: 3;
+    top: 0px;
+    left: 0px;
+}
+.athcarte{
+  border: solid 5px goldenrod;
+  position:relative;
+  overflow: hidden;
+  width: 200px;
+  height: 200px;
+  z-index: 2;
+}
+.athaccor{
+  background-color: rgb(80, 4, 19);
+  color: white;
+
+}
+.athaccor:hover{
+  background-color: rgba(6, 65, 141, 0.596);
+  color: goldenrod;
+}
+.athaccor2{
+  color: black;
+}
+.athcard{
+  background-color: rgb(80, 4, 19);
+}
+.athcard:hover{
+  background-color: rgba(151, 9, 37, 0.568);
+}
+.athimgl{
+  height: 700px;
+}
+.athvideo{
+  object-fit: cover;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  
+}
+.contenaire{
+position: relative;
+}
+.athsup{
+z-index: 2;
+top: 50px;
+}
+.athsup2{
+  z-index: 2;
+  top: 100px;
+  left: 200px;
+}
+.athsup3{
+  z-index: 2;
+  top: 400px;
+  left: 400px;
+}
